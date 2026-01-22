@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    float amount, discount = 0, finalAmount;
+
+    printf("Enter purchase amount: ");
+    scanf("%f", &amount);
+
+    if (amount >= 5000) {
+        discount = amount * 0.10;   // 10% discount
+        printf("Customer gets a discount of %.2f\n", discount);
+    } else {
+        printf("Customer does not get any discount\n");
+    }
+
+    finalAmount = amount - disco
